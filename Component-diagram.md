@@ -1,4 +1,5 @@
-![Снимок_экрана_2022-11-19_в_19.20.06](uploads/5aedba2f7403c037dc4ad07658432d97/Снимок_экрана_2022-11-19_в_19.20.06.png)
+
+![image](https://user-images.githubusercontent.com/91744404/222806001-582e6ab6-a805-4602-9daf-83b8e1910228.png)
 
 - **Gitlab-ci** builds a jar file of **backend** with maven and runs it in a docker image using docker-compose.
 - **Gitlab-ci** copies files of **frontend** and runs it in a docker image using docker-compose.
